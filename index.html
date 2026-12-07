@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>KAHLA — Hand-Painted Ceramic Tiles &amp; Workshops</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Instrument+Sans:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Site Header -->
+  <header class="site-header" id="top">
+    <div class="header-inner">
+      <a href="#top" class="brand-lockup" aria-label="KAHLA Home">
+        <img src="assets/logo-mark.svg" alt="" width="69" height="68" class="brand-logo-mark">
+        <span class="brand-wordmark">KAHLA</span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <a href="#about" class="nav-btn">ABOUT</a>
+        <a href="#collection" class="nav-btn">COLLECTION</a>
+        <a href="#workshops" class="nav-btn">WORKSHOPS</a>
+        <a href="#contact" class="nav-btn">CONTACT</a>
+      </nav>
+
+      <div class="header-mobile-controls">
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobileMenuToggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobileNavDrawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav-drawer" id="mobileNavDrawer" hidden>
+      <a href="#about" class="nav-btn">ABOUT</a>
+      <a href="#collection" class="nav-btn">COLLECTION</a>
+      <a href="#workshops" class="nav-btn">WORKSHOPS</a>
+      <a href="#contact" class="nav-btn">CONTACT</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / About Section -->
+    <section class="hero-section" id="about" aria-labelledby="hero-heading">
+      <div class="hero-grid">
+        <!-- Left Tile Mosaic (3x4) -->
+        <div class="hero-mosaic-left" aria-hidden="true">
+          <img src="assets/tile-8.png" alt="" class="mosaic-tile">
+          <img src="assets/tile-square-a.png" alt="" class="mosaic-tile">
+          <img src="assets/tile-square-b.png" alt="" class="mosaic-tile">
+          <img src="assets/tile-36.png" alt="" class="mosaic-tile">
+          <img src="assets/tile-25.png" alt="" class="mosaic-tile">
+          <img src="assets/tile-18.png" alt="" class="mosaic-tile">
+          <img src="assets/tile-13.png" alt="" class="mosaic-tile">
+          <img src="assets/tile-28.png" alt="" class="mosaic-tile">
+          <img src="assets/tile-23.png" alt="" class="mosaic-tile">
+          <img src="assets/tile-8.png" alt="" class="mosaic-tile">
+          <img src="assets/tile-4.png" alt="" class="mosaic-tile">
+          <img src="assets/tile-2.png" alt="" class="mosaic-tile">
+        </div>
+
+        <!-- Center Editorial Copy -->
+        <div class="hero-center-copy">
+          <h1 id="hero-heading" class="hero-headline">
+            I BRING TOGETHER THE BEAUTY OF EUROPEAN ORNAMENTS AND THE ART OF CERAMICS.
+          </h1>
+          <div class="hero-idea-block">
+            <h2 class="hero-subheading">OUR IDEA</h2>
+            <p class="hero-idea-text">
+              To inspire you to create something truly personal — a reflection of who you are.
+            </p>
+          </div>
+        </div>
+
+        <!-- Right Captions & Stepped Staircase Mosaic -->
+        <div class="hero-right-zone">
+          <div class="hero-right-captions">
+            <p class="hero-caption caption-top">
+              Each tile has its own pattern, colours and character.
+            </p>
+            <p class="hero-caption caption-bottom">
+              Paint your own tiles at our workshops.
+            </p>
+          </div>
+
+          <div class="hero-mosaic-right" aria-hidden="true">
+            <!-- Row 1 (5 columns, tile at col 2) -->
+            <div class="mosaic-spacer"></div>
+            <img src="assets/tile-21.png" alt="" class="mosaic-tile">
+            <div class="mosaic-spacer"></div>
+            <div class="mosaic-spacer"></div>
+            <div class="mosaic-spacer"></div>
+
+            <!-- Row 2 (5 columns, tiles at col 3 & 5) -->
+            <div class="mosaic-spacer"></div>
+            <div class="mosaic-spacer"></div>
+            <img src="assets/tile-19.png" alt="" class="mosaic-tile">
+            <div class="mosaic-spacer"></div>
+            <img src="assets/tile-20.png" alt="" class="mosaic-tile">
+
+            <!-- Row 3 (5 columns, full row) -->
+            <img src="assets/tile-33.png" alt="" class="mosaic-tile">
+            <img src="assets/tile-31.png" alt="" class="mosaic-tile">
+            <img src="assets/tile-1.png" alt="" class="mosaic-tile">
+            <img src="assets/tile-22.png" alt="" class="mosaic-tile">
+            <img src="assets/tile-7.png" alt="" class="mosaic-tile">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Best Seller: Green Tile Mirror -->
+    <section class="bestseller-section" aria-labelledby="bestseller-heading">
+      <div class="bestseller-layout">
+        <div class="bestseller-info">
+          <p class="bestseller-eyebrow">BEST SELLER</p>
+          <h2 id="bestseller-heading" class="bestseller-title">GREEN TILE MIRROR</h2>
+          <p class="bestseller-desc">
+            An artistic mirror framed with unique hand-painted ceramic tiles. Choose your favourite patterns, combine different designs and create a mirror that is truly yours.
+          </p>
+          <button
+            type="button"
+            class="btn-buy-mirror"
+            id="buyMirrorBtn"
+          >
+            <span>BUY NOW</span>
+            <img src="assets/cart-icon-light.svg" alt="" width="28" height="28" class="btn-icon-cart">
+          </button>
+        </div>
+
+        <div class="bestseller-showcase">
+          <div class="bestseller-green-panel">
+            <span class="bestseller-price">$ 1200</span>
+          </div>
+          <div class="bestseller-mirror-wrap">
+            <img
+              src="assets/mirror.png"
+              alt="Green Tile Mirror framed with hand-painted ceramic tiles"
+              class="bestseller-mirror-img"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Shop Now Collection Grid -->
+    <section class="shop-section" id="collection" aria-labelledby="shop-heading">
+      <div class="section-container">
+        <h2 id="shop-heading" class="section-title-center">SHOP NOW</h2>
+
+        <div class="shop-grid" id="shopGrid">
+          <!-- Populated dynamically from product catalog in app.js with semantic buttons & images -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Frequently Asked Questions -->
+    <section class="faq-section" id="faq" aria-labelledby="faq-heading">
+      <div class="section-container faq-layout">
+        <h2 id="faq-heading" class="faq-heading">Frequently asked questions</h2>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item">
+            <button
+              type="button"
+              class="faq-trigger"
+              aria-expanded="false"
+              aria-controls="faq-panel-1"
+              id="faq-btn-1"
+            >
+              <span class="faq-question">Why choose KAHLA tiles?</span>
+              <img src="assets/chevron-down.svg" alt="" width="24" height="24" class="faq-chevron">
+            </button>
+            <div class="faq-divider" aria-hidden="true"></div>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" hidden>
+              <div class="faq-answer">
+                <p>More than just ceramic tiles, each KAHLA piece is a little work of art. Hand-painted ornaments, rich colours and intricate details give every tile its own unique character.</p>
+                <p>Unlike ordinary decorative tiles, KAHLA pieces can be purchased individually, allowing you to mix patterns, experiment with colours and create combinations that reflect your personal style.</p>
+                <p>Use them to decorate your space, add an artistic touch to your interior or create a one-of-a-kind mirror framed with your favourite designs. Whether you choose one special tile or combine several into a complete composition, every piece brings something unique to your home. Explore our collection and create something truly yours.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button
+              type="button"
+              class="faq-trigger"
+              aria-expanded="false"
+              aria-controls="faq-panel-2"
+              id="faq-btn-2"
+            >
+              <span class="faq-question">Are hand-painted tiles better than machine-made tiles?</span>
+              <img src="assets/chevron-down.svg" alt="" width="24" height="24" class="faq-chevron">
+            </button>
+            <div class="faq-divider" aria-hidden="true"></div>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <div class="faq-answer">
+                <p>Hand-painted tiles offer something that machine-made designs cannot: individuality. Each KAHLA tile is decorated with carefully crafted patterns, rich colours and artistic details.</p>
+                <p>Subtle variations in the painting make every piece unique, giving it character and a personal touch. No two tiles are exactly alike — and that's what makes them special.</p>
+                <p>With KAHLA, you're not simply choosing a tile. You're choosing a little piece of art to make your space truly yours.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Memory Game Section -->
+    <section class="memory-section" id="memory-game" aria-labelledby="memory-heading">
+      <div class="memory-inner">
+        <h2 id="memory-heading" class="memory-title">MEMORY GAME</h2>
+        <p class="memory-subtitle">
+          Flip the tiles and find all matching pairs. Test your memory and attention by revealing two tiles at a time!
+        </p>
+
+        <div class="memory-board" id="memoryBoard" role="grid" aria-label="Ceramic Tile Memory Game">
+          <!-- 20 interactive flip-tiles rendered by app.js -->
+        </div>
+
+        <div class="memory-progress-wrap">
+          <div
+            class="memory-progress-track"
+            role="progressbar"
+            aria-valuemin="0"
+            aria-valuemax="10"
+            aria-valuenow="0"
+            id="memoryProgressTrack"
+          >
+            <div class="memory-progress-fill" id="memoryProgressFill" style="width: 0%;"></div>
+          </div>
+
+          <div class="memory-controls">
+            <span class="memory-status" id="memoryStatus">0 / 10 pairs · 0 moves</span>
+            <button type="button" class="memory-btn" id="memoryPeekBtn">Peek Tiles</button>
+            <button type="button" class="memory-btn" id="memoryResetBtn">Restart Game</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Workshops Section -->
+    <section class="workshops-section" id="workshops" aria-labelledby="workshops-heading">
+      <div class="section-container">
+        <h2 id="workshops-heading" class="section-title-center">WORKSHOPS</h2>
+
+        <div class="workshops-layout">
+          <div class="workshops-collage">
+            <div class="workshop-col workshop-col-left">
+              <div class="workshop-photo workshop-photo-1">
+                <img src="assets/workshop-1.png" alt="Participants holding their painted ceramic tiles at a KAHLA workshop">
+              </div>
+              <div class="workshop-photo workshop-photo-2">
+                <img src="assets/workshop-2.png" alt="Artist hand-painting a ceramic tile by candlelight">
+              </div>
+            </div>
+            <div class="workshop-col workshop-col-right">
+              <div class="workshop-photo workshop-photo-4">
+                <img src="assets/workshop-4.png" alt="Workshop guests painting intricate patterns on ceramic tiles">
+              </div>
+              <div class="workshop-photo workshop-photo-3">
+                <img src="assets/workshop-3.png" alt="Smiling participant crafting a custom KAHLA ceramic ornament">
+              </div>
+            </div>
+          </div>
+
+          <div class="workshops-details">
+            <p class="workshops-intro">
+              I invite you to immerse yourself in a world of colours, ornaments, and creativity! At our workshops, you’ll discover the art of ceramic painting and create your very own decorative tile.
+            </p>
+            <p class="workshops-lead">
+              During the workshop, you will have the opportunity to:
+            </p>
+
+            <ul class="workshops-list">
+              <li class="workshops-list-item">
+                <img src="assets/ornament-bullet.svg" alt="" width="48" height="48" class="workshop-bullet-icon">
+                <span>Discover the traditions of decorative ceramic painting.</span>
+              </li>
+              <li class="workshops-list-item">
+                <img src="assets/ornament-bullet.svg" alt="" width="48" height="48" class="workshop-bullet-icon">
+                <span>Learn about the characteristics of European ornaments and their symbolism.</span>
+              </li>
+              <li class="workshops-list-item">
+                <img src="assets/ornament-bullet.svg" alt="" width="48" height="48" class="workshop-bullet-icon">
+                <span>Learn how to combine colours, shapes, and decorative elements.</span>
+              </li>
+              <li class="workshops-list-item">
+                <img src="assets/ornament-bullet.svg" alt="" width="48" height="48" class="workshop-bullet-icon">
+                <span>Experiment with different pattern-painting techniques.</span>
+              </li>
+              <li class="workshops-list-item">
+                <img src="assets/ornament-bullet.svg" alt="" width="48" height="48" class="workshop-bullet-icon">
+                <span>Create your own unique ceramic tile design.</span>
+              </li>
+            </ul>
+
+            <button type="button" class="btn-workshop" id="openWorkshopModalBtn">
+              JOIN A WORKSHOP
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Brand Banner & Footer -->
+  <footer class="site-footer" id="contact">
+    <div class="footer-brand-strip">
+      <div class="footer-tile-box">
+        <img src="assets/tile-square-a.png" alt="KAHLA signature ceramic tile" class="footer-tile-img">
+      </div>
+      <div class="footer-wordmark-box">
+        <img src="assets/kahla-wordmark.svg" alt="KAHLA" class="footer-wordmark-svg">
+      </div>
+    </div>
+
+    <div class="footer-sage-band">
+      <div class="footer-pattern-bg" aria-hidden="true"></div>
+      <div class="footer-content">
+        <div class="footer-col">
+          <h3 class="footer-heading">KAHLA Studio</h3>
+          <p class="footer-text">Hand-painted ceramic tiles, bespoke tile mirrors, and ceramic ornament workshops.</p>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Explore</h3>
+          <ul class="footer-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#collection">Collection</a></li>
+            <li><a href="#memory-game">Memory Game</a></li>
+            <li><a href="#workshops">Workshops</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3 class="footer-heading">Contact</h3>
+          <p class="footer-text">hello@kahla-ceramics.studio</p>
+          <p class="footer-text">Custom orders &amp; private workshops available on request.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Cart Trigger -->
+  <button
+    type="button"
+    class="floating-cart-btn"
+    id="floatingCartBtn"
+    aria-label="Open shopping cart"
+  >
+    <img src="assets/cart-icon-light.svg" alt="" width="28" height="28">
+    <span class="floating-cart-label">Cart</span>
+    <span class="floating-cart-badge" id="cartCountBadge">0</span>
+  </button>
+
+  <!-- Product Detail Modal (matches Figma frame MacBook Pro 14" - 10) -->
+  <div class="modal-backdrop" id="pdpModal" hidden role="dialog" aria-modal="true" aria-labelledby="pdpTitle">
+    <div class="pdp-dialog">
+      <div class="pdp-header">
+        <div class="pdp-header-inner">
+          <div class="brand-lockup">
+            <img src="assets/logo-mark.svg" alt="" width="69" height="68" class="brand-logo-mark">
+            <span class="brand-wordmark">KAHLA</span>
+          </div>
+          <div class="pdp-header-actions">
+            <button type="button" class="nav-btn pdp-nav-link" data-jump="#about">ABOUT</button>
+            <button type="button" class="nav-btn pdp-nav-link" data-jump="#collection">COLLECTION</button>
+            <button type="button" class="nav-btn pdp-nav-link" data-jump="#workshops">WORKSHOPS</button>
+            <button type="button" class="nav-btn pdp-nav-link" data-jump="#contact">CONTACT</button>
+            <button type="button" class="pdp-close-btn" id="closePdpBtn" aria-label="Close product details">✕</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="pdp-body">
+        <div class="pdp-main-grid">
+          <div class="pdp-gallery">
+            <button type="button" class="pdp-arrow pdp-arrow-prev" id="pdpPrevBtn" aria-label="Previous tile image">
+              <img src="assets/pdp-arrow-left.svg" alt="" width="56" height="56">
+            </button>
+            <div class="pdp-image-frame">
+              <img src="assets/tile-shop-1.png" alt="Tulipan Rojo Tile" id="pdpImage" class="pdp-main-img">
+            </div>
+            <button type="button" class="pdp-arrow pdp-arrow-next" id="pdpNextBtn" aria-label="Next tile image">
+              <img src="assets/pdp-arrow-right.svg" alt="" width="56" height="56">
+            </button>
+          </div>
+
+          <div class="pdp-info">
+            <div class="pdp-title-row">
+              <h2 class="pdp-title" id="pdpTitle">Tulipan Rojo Tile</h2>
+              <span class="pdp-price" id="pdpPrice">$ 35.00</span>
+            </div>
+
+            <dl class="pdp-specs">
+              <div class="pdp-spec-row">
+                <dt>Collection</dt>
+                <dd id="pdpCollection">Collection</dd>
+              </div>
+              <div class="pdp-spec-row">
+                <dt>Category</dt>
+                <dd id="pdpCategory">Stained-glass tile</dd>
+              </div>
+              <div class="pdp-spec-row">
+                <dt>Size</dt>
+                <dd id="pdpSize">12*12 cm</dd>
+              </div>
+              <div class="pdp-spec-row">
+                <dt>Colour</dt>
+                <dd><span class="pdp-colour-swatch" id="pdpColourSwatch" aria-label="Olive Gold"></span></dd>
+              </div>
+            </dl>
+
+            <div class="pdp-descriptions" id="pdpDescriptions">
+              <p>A wreath of blooming tulips inspired by the freshness and beauty of spring. Delicate blue petals, sunny yellow accents and vivid red flowers come together in a playful, symmetrical ornament. Every detail is carefully hand-painted, with glossy glaze adding depth and a beautiful shine to the raised patterns.</p>
+              <p>The warm golden edges complete the design, giving the tile a touch of elegance. Each piece is made with care, making it a special decorative accent for your home.</p>
+            </div>
+
+            <div class="pdp-purchase-row">
+              <div class="pdp-qty-box" aria-label="Quantity selector">
+                <button type="button" class="pdp-qty-btn" id="pdpQtyMinus" aria-label="Decrease quantity">−</button>
+                <span class="pdp-qty-value" id="pdpQtyValue">01</span>
+                <button type="button" class="pdp-qty-btn" id="pdpQtyPlus" aria-label="Increase quantity">+</button>
+              </div>
+
+              <button type="button" class="pdp-add-btn" id="pdpAddToCartBtn">Add to cart</button>
+
+              <button type="button" class="pdp-wishlist-btn" id="pdpWishlistBtn" aria-label="Toggle wishlist" aria-pressed="false">
+                <img src="assets/heart-dark.svg" alt="" width="46" height="45">
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="pdp-popular-section">
+          <h3 class="pdp-popular-heading">POPULAR</h3>
+          <div class="popular-grid" id="popularGrid">
+            <!-- Populated by app.js -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Cart Slide-Over Drawer -->
+  <div class="drawer-backdrop" id="cartDrawerBackdrop" hidden>
+    <aside class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cartDrawerTitle">
+      <div class="cart-drawer-header">
+        <h2 id="cartDrawerTitle">Your Cart</h2>
+        <button type="button" class="drawer-close-btn" id="closeCartBtn" aria-label="Close cart">✕</button>
+      </div>
+      <div class="cart-drawer-items" id="cartItemsContainer"></div>
+      <div class="cart-drawer-footer">
+        <div class="cart-total-row">
+          <span>Subtotal</span>
+          <strong id="cartSubtotal">$ 0.00</strong>
+        </div>
+        <button type="button" class="btn-checkout" id="checkoutBtn">Place Order Request</button>
+      </div>
+    </aside>
+  </div>
+
+  <!-- Workshop Registration Modal -->
+  <div class="modal-backdrop" id="workshopModal" hidden role="dialog" aria-modal="true" aria-labelledby="workshopModalTitle">
+    <div class="workshop-dialog">
+      <div class="workshop-dialog-header">
+        <h2 id="workshopModalTitle">Join a KAHLA Workshop</h2>
+        <button type="button" class="drawer-close-btn" id="closeWorkshopBtn" aria-label="Close workshop registration">✕</button>
+      </div>
+      <p class="workshop-dialog-subtitle">
+        Reserve your spot to learn traditional ceramic painting and craft your own hand-painted tile.
+      </p>
+      <form id="workshopForm" class="workshop-form">
+        <label class="form-field">
+          <span>Full Name</span>
+          <input type="text" name="name" required placeholder="Olena Kovalenko">
+        </label>
+        <label class="form-field">
+          <span>Email Address</span>
+          <input type="email" name="email" required placeholder="olena@example.com">
+        </label>
+        <label class="form-field">
+          <span>Preferred Session</span>
+          <select name="session">
+            <option value="Saturday Morning (11:00 – 14:00)">Saturday Morning (11:00 – 14:00)</option>
+            <option value="Sunday Afternoon (15:00 – 18:00)">Sunday Afternoon (15:00 – 18:00)</option>
+            <option value="Private Group Session">Private Group Session</option>
+          </select>
+        </label>
+        <button type="submit" class="btn-checkout">Confirm Registration</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Live Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
