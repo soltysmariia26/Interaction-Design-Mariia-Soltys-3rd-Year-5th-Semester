@@ -123,7 +123,7 @@
     <!-- Best Seller: Green Tile Mirror -->
     <section class="bestseller-section" aria-labelledby="bestseller-heading">
       <div class="bestseller-layout">
-        <div class="bestseller-info">
+        <div class="bestseller-info" data-reveal="fade-up">
           <p class="bestseller-eyebrow">BEST SELLER</p>
           <h2 id="bestseller-heading" class="bestseller-title">GREEN TILE MIRROR</h2>
           <p class="bestseller-desc">
@@ -139,7 +139,7 @@
           </button>
         </div>
 
-        <div class="bestseller-showcase">
+        <div class="bestseller-showcase" data-reveal="fade-left">
           <div class="bestseller-green-panel">
             <span class="bestseller-price">$ 1200</span>
           </div>
@@ -157,7 +157,7 @@
     <!-- Shop Now Collection Grid -->
     <section class="shop-section" id="collection" aria-labelledby="shop-heading">
       <div class="section-container">
-        <h2 id="shop-heading" class="section-title-center">SHOP NOW</h2>
+        <h2 id="shop-heading" class="section-title-center" data-reveal="fade-up">SHOP NOW</h2>
 
         <div class="shop-grid" id="shopGrid">
           <!-- Populated dynamically from product catalog in app.js with semantic buttons & images -->
@@ -168,9 +168,9 @@
     <!-- Frequently Asked Questions -->
     <section class="faq-section" id="faq" aria-labelledby="faq-heading">
       <div class="section-container faq-layout">
-        <h2 id="faq-heading" class="faq-heading">Frequently asked questions</h2>
+        <h2 id="faq-heading" class="faq-heading" data-reveal="fade-up">Frequently asked questions</h2>
 
-        <div class="faq-list" id="faqList">
+        <div class="faq-list" id="faqList" data-reveal="fade-up">
           <div class="faq-item">
             <button
               type="button"
@@ -183,11 +183,13 @@
               <img src="assets/chevron-down.svg" alt="" width="24" height="24" class="faq-chevron">
             </button>
             <div class="faq-divider" aria-hidden="true"></div>
-            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" hidden>
-              <div class="faq-answer">
-                <p>More than just ceramic tiles, each KAHLA piece is a little work of art. Hand-painted ornaments, rich colours and intricate details give every tile its own unique character.</p>
-                <p>Unlike ordinary decorative tiles, KAHLA pieces can be purchased individually, allowing you to mix patterns, experiment with colours and create combinations that reflect your personal style.</p>
-                <p>Use them to decorate your space, add an artistic touch to your interior or create a one-of-a-kind mirror framed with your favourite designs. Whether you choose one special tile or combine several into a complete composition, every piece brings something unique to your home. Explore our collection and create something truly yours.</p>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <div class="faq-answer">
+                  <p>More than just ceramic tiles, each KAHLA piece is a little work of art. Hand-painted ornaments, rich colours and intricate details give every tile its own unique character.</p>
+                  <p>Unlike ordinary decorative tiles, KAHLA pieces can be purchased individually, allowing you to mix patterns, experiment with colours and create combinations that reflect your personal style.</p>
+                  <p>Use them to decorate your space, add an artistic touch to your interior or create a one-of-a-kind mirror framed with your favourite designs. Whether you choose one special tile or combine several into a complete composition, every piece brings something unique to your home. Explore our collection and create something truly yours.</p>
+                </div>
               </div>
             </div>
           </div>
@@ -204,11 +206,13 @@
               <img src="assets/chevron-down.svg" alt="" width="24" height="24" class="faq-chevron">
             </button>
             <div class="faq-divider" aria-hidden="true"></div>
-            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
-              <div class="faq-answer">
-                <p>Hand-painted tiles offer something that machine-made designs cannot: individuality. Each KAHLA tile is decorated with carefully crafted patterns, rich colours and artistic details.</p>
-                <p>Subtle variations in the painting make every piece unique, giving it character and a personal touch. No two tiles are exactly alike — and that's what makes them special.</p>
-                <p>With KAHLA, you're not simply choosing a tile. You're choosing a little piece of art to make your space truly yours.</p>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" aria-hidden="true">
+              <div class="faq-panel-inner">
+                <div class="faq-answer">
+                  <p>Hand-painted tiles offer something that machine-made designs cannot: individuality. Each KAHLA tile is decorated with carefully crafted patterns, rich colours and artistic details.</p>
+                  <p>Subtle variations in the painting make every piece unique, giving it character and a personal touch. No two tiles are exactly alike — and that's what makes them special.</p>
+                  <p>With KAHLA, you're not simply choosing a tile. You're choosing a little piece of art to make your space truly yours.</p>
+                </div>
               </div>
             </div>
           </div>
@@ -219,8 +223,8 @@
     <!-- Memory Game Section -->
     <section class="memory-section" id="memory-game" aria-labelledby="memory-heading">
       <div class="memory-inner">
-        <h2 id="memory-heading" class="memory-title">MEMORY GAME</h2>
-        <p class="memory-subtitle">
+        <h2 id="memory-heading" class="memory-title" data-reveal="fade-up">MEMORY GAME</h2>
+        <p class="memory-subtitle" data-reveal="fade-up">
           Flip the tiles and find all matching pairs. Test your memory and attention by revealing two tiles at a time!
         </p>
 
@@ -228,7 +232,7 @@
           <!-- 20 interactive flip-tiles rendered by app.js -->
         </div>
 
-        <div class="memory-progress-wrap">
+        <div class="memory-progress-wrap" data-reveal="fade-up">
           <div
             class="memory-progress-track"
             role="progressbar"
@@ -252,60 +256,60 @@
     <!-- Workshops Section -->
     <section class="workshops-section" id="workshops" aria-labelledby="workshops-heading">
       <div class="section-container">
-        <h2 id="workshops-heading" class="section-title-center">WORKSHOPS</h2>
+        <h2 id="workshops-heading" class="section-title-center" data-reveal="fade-up">WORKSHOPS</h2>
 
         <div class="workshops-layout">
           <div class="workshops-collage">
             <div class="workshop-col workshop-col-left">
-              <div class="workshop-photo workshop-photo-1">
+              <div class="workshop-photo workshop-photo-1" data-reveal="fade-up">
                 <img src="assets/workshop-1.png" alt="Participants holding their painted ceramic tiles at a KAHLA workshop">
               </div>
-              <div class="workshop-photo workshop-photo-2">
+              <div class="workshop-photo workshop-photo-2" data-reveal="fade-up">
                 <img src="assets/workshop-2.png" alt="Artist hand-painting a ceramic tile by candlelight">
               </div>
             </div>
             <div class="workshop-col workshop-col-right">
-              <div class="workshop-photo workshop-photo-4">
+              <div class="workshop-photo workshop-photo-4" data-reveal="fade-up">
                 <img src="assets/workshop-4.png" alt="Workshop guests painting intricate patterns on ceramic tiles">
               </div>
-              <div class="workshop-photo workshop-photo-3">
+              <div class="workshop-photo workshop-photo-3" data-reveal="fade-up">
                 <img src="assets/workshop-3.png" alt="Smiling participant crafting a custom KAHLA ceramic ornament">
               </div>
             </div>
           </div>
 
           <div class="workshops-details">
-            <p class="workshops-intro">
+            <p class="workshops-intro" data-reveal="fade-up">
               I invite you to immerse yourself in a world of colours, ornaments, and creativity! At our workshops, you’ll discover the art of ceramic painting and create your very own decorative tile.
             </p>
-            <p class="workshops-lead">
+            <p class="workshops-lead" data-reveal="fade-up">
               During the workshop, you will have the opportunity to:
             </p>
 
             <ul class="workshops-list">
-              <li class="workshops-list-item">
+              <li class="workshops-list-item" data-reveal="fade-up">
                 <img src="assets/ornament-bullet.svg" alt="" width="48" height="48" class="workshop-bullet-icon">
                 <span>Discover the traditions of decorative ceramic painting.</span>
               </li>
-              <li class="workshops-list-item">
+              <li class="workshops-list-item" data-reveal="fade-up">
                 <img src="assets/ornament-bullet.svg" alt="" width="48" height="48" class="workshop-bullet-icon">
                 <span>Learn about the characteristics of European ornaments and their symbolism.</span>
               </li>
-              <li class="workshops-list-item">
+              <li class="workshops-list-item" data-reveal="fade-up">
                 <img src="assets/ornament-bullet.svg" alt="" width="48" height="48" class="workshop-bullet-icon">
                 <span>Learn how to combine colours, shapes, and decorative elements.</span>
               </li>
-              <li class="workshops-list-item">
+              <li class="workshops-list-item" data-reveal="fade-up">
                 <img src="assets/ornament-bullet.svg" alt="" width="48" height="48" class="workshop-bullet-icon">
                 <span>Experiment with different pattern-painting techniques.</span>
               </li>
-              <li class="workshops-list-item">
+              <li class="workshops-list-item" data-reveal="fade-up">
                 <img src="assets/ornament-bullet.svg" alt="" width="48" height="48" class="workshop-bullet-icon">
                 <span>Create your own unique ceramic tile design.</span>
               </li>
             </ul>
 
-            <button type="button" class="btn-workshop" id="openWorkshopModalBtn">
+            <button type="button" class="btn-workshop" id="openWorkshopModalBtn" data-reveal="fade-up">
               JOIN A WORKSHOP
             </button>
           </div>
@@ -316,7 +320,7 @@
 
   <!-- Brand Banner & Footer -->
   <footer class="site-footer" id="contact">
-    <div class="footer-brand-strip">
+    <div class="footer-brand-strip" data-reveal="fade-up">
       <div class="footer-tile-box">
         <img src="assets/tile-square-a.png" alt="KAHLA signature ceramic tile" class="footer-tile-img">
       </div>

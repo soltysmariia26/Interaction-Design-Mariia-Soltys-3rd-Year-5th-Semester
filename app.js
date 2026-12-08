@@ -266,10 +266,12 @@ function renderShopGrid() {
   if (!grid) return;
 
   grid.innerHTML = '';
-  SHOP_TILES.forEach((tile) => {
+  SHOP_TILES.forEach((tile, index) => {
     const card = document.createElement('button');
     card.type = 'button';
     card.className = 'shop-card';
+    card.setAttribute('data-reveal', 'fade-up');
+    card.style.setProperty('--reveal-delay', `${index * 40}ms`);
     card.setAttribute('aria-label', `View ${tile.title}`);
     card.innerHTML = `
       <div class="shop-card-media">
@@ -295,10 +297,12 @@ function initFaqAccordion() {
       const expanded = trigger.getAttribute('aria-expanded') === 'true';
       const panelId = trigger.getAttribute('aria-controls');
       const panel = document.getElementById(panelId);
-      if (!panel) return;
+      const item = trigger.closest('.faq-item');
+      if (!panel || !item) return;
 
       trigger.setAttribute('aria-expanded', String(!expanded));
-      panel.hidden = expanded;
+      panel.setAttribute('aria-hidden', String(expanded));
+      item.classList.toggle('is-open', !expanded);
     });
   });
 }
@@ -358,6 +362,8 @@ function renderMemoryBoard() {
     btn.type = 'button';
     btn.className = 'memory-card';
     btn.dataset.index = String(index);
+    btn.setAttribute('data-reveal', 'fade-up');
+    btn.style.setProperty('--reveal-delay', `${index * 18}ms`);
     btn.setAttribute('aria-label', `Memory card ${index + 1}`);
     btn.innerHTML = `
       <div class="memory-card-inner">
@@ -398,8 +404,14 @@ function handleMemoryCardClick(index) {
 
   if (firstCard.key === secondCard.key) {
     mem.matchedKeys.add(firstCard.key);
-    board.querySelector(`[data-index="${firstIdx}"]`)?.classList.add('is-matched');
-    board.querySelector(`[data-index="${secondIdx}"]`)?.classList.add('is-matched');
+    const firstEl = board.querySelector(`[data-index="${firstIdx}"]`);
+    const secondEl = board.querySelector(`[data-index="${secondIdx}"]`);
+    firstEl?.classList.add('is-matched', 'is-just-matched');
+    secondEl?.classList.add('is-matched', 'is-just-matched');
+    setTimeout(() => {
+      firstEl?.classList.remove('is-just-matched');
+      secondEl?.classList.remove('is-just-matched');
+    }, 600);
     mem.flippedIndices = [];
     updateMemoryProgress();
 
@@ -408,10 +420,14 @@ function handleMemoryCardClick(index) {
     }
   } else {
     mem.locked = true;
+    const firstEl = board.querySelector(`[data-index="${firstIdx}"]`);
+    const secondEl = board.querySelector(`[data-index="${secondIdx}"]`);
+    firstEl?.classList.add('is-mismatch');
+    secondEl?.classList.add('is-mismatch');
     updateMemoryProgress();
     setTimeout(() => {
-      board.querySelector(`[data-index="${firstIdx}"]`)?.classList.remove('is-flipped');
-      board.querySelector(`[data-index="${secondIdx}"]`)?.classList.remove('is-flipped');
+      firstEl?.classList.remove('is-flipped', 'is-mismatch');
+      secondEl?.classList.remove('is-flipped', 'is-mismatch');
       mem.flippedIndices = [];
       mem.locked = false;
     }, 780);
@@ -576,6 +592,12 @@ function addToCart({ id, title, price, image, qty }) {
     state.cart.push({ id, title, price, image, qty });
   }
   renderCart();
+  const badge = document.getElementById('cartCountBadge');
+  if (badge) {
+    badge.classList.remove('is-bumped');
+    void badge.offsetWidth;
+    badge.classList.add('is-bumped');
+  }
   showToast(`Added ${qty} × ${title} to cart`);
 }
 
@@ -639,6 +661,48 @@ function closeCartDrawer() {
   if (backdrop) backdrop.hidden = true;
 }
 
+function initScrollAnimations() {
+  document.documentElement.classList.add('js-animations-ready');
+
+  document.querySelectorAll('.workshops-list-item[data-reveal]').forEach((item, index) => {
+    item.style.setProperty('--reveal-delay', `${index * 75}ms`);
+  });
+
+  const revealTargets = document.querySelectorAll('[data-reveal]');
+  if (!('IntersectionObserver' in window)) {
+    revealTargets.forEach((el) => el.classList.add('is-revealed'));
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-revealed');
+          observer.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.05, rootMargin: '0px 0px 60px 0px' }
+  );
+
+  revealTargets.forEach((el) => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top < window.innerHeight * 0.96) {
+      el.classList.add('is-revealed');
+    } else {
+      observer.observe(el);
+    }
+  });
+
+  const header = document.querySelector('.site-header');
+  const syncHeaderScroll = () => {
+    header?.classList.toggle('is-scrolled', window.scrollY > 12);
+  };
+  syncHeaderScroll();
+  window.addEventListener('scroll', syncHeaderScroll, { passive: true });
+}
+
 /* ===========================
    INITIALIZATION & EVENTS
    =========================== */
@@ -647,6 +711,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initFaqAccordion();
   initMemoryGame();
   renderCart();
+  initScrollAnimations();
 
   // Mobile Menu
   const mobileToggle = document.getElementById('mobileMenuToggle');
@@ -679,6 +744,9 @@ document.addEventListener('DOMContentLoaded', () => {
   // Memory Game Controls
   document.getElementById('memoryResetBtn')?.addEventListener('click', () => {
     initMemoryGame();
+    document.querySelectorAll('#memoryBoard .memory-card').forEach((card) => {
+      card.classList.add('is-revealed');
+    });
     showToast('Memory tiles shuffled');
   });
   document.getElementById('memoryPeekBtn')?.addEventListener('click', peekMemoryTiles);
